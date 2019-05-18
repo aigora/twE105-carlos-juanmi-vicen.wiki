@@ -23,6 +23,18 @@ Una vez pulsado el botón de intro para avanzar a la siguiente pantalla, nos apa
 
 
 
+Ahora, explicaremos el código más detalladamente ciñéndonos los archivos .c y .h que constituyen el programa.
+Para empezar, comenzaremos con el archivo dedicado a las funciones: 
+
+
+
+
+
+
+
+
+
+
 
 
 
