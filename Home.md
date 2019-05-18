@@ -10,11 +10,18 @@ Comienzas con un millón de euros repartidos en 40 fajos de 25.000€. El juego 
 * Bloque 3: solo habrá una única pregunta (pregunta final). Sólo habrá dos posibles opciones y tendrás que apostar todo el dinero que te quede a una de ellas. 
 
 Ahora, profundizaremos en el programa en sí y explicaremos el funcionamiento del juego a través de todas las pantallas posibles a lo largo del juego. La primera pantalla que sale en el juego Carlos (el presentador del juego) nos da la bienvenida y nos pregunta nuestro nombre y apellidos. En caso de ser nuevos en el juego nos dará a elegir entre si queremos que nos explique las normas o no.
-![](foto 1)
+![](https://github.com/aigora/twE105-carlos-juanmi-vicen/blob/master/Images/Captura%201.PNG)
 Si ya hemos jugado antes al juego no nos explicará las normas y ya nos da la opción de saltar a la siguiente pantalla.
-![](foto 2).
-Una vez pulsado el botón de intro para avanzar a la siguiente pantalla, nos aparecerá la primera elección de temas. Al elegir un tema nos saldrá una pregunta con cuatro posibles respuestas. Repartiremos el dinero siguiendo las normas que se explicaron anteriormente.
+![](https://github.com/aigora/twE105-carlos-juanmi-vicen/blob/master/Images/Captura%202%20ya%20se%20sabe%20el%20nombre.PNG)
+Una vez pulsado el botón de intro para avanzar a la siguiente pantalla, nos aparecerá la primera elección de temas. Al elegir un tema nos saldrá una pregunta con cuatro posibles respuestas. Repartiremos el dinero siguiendo las normas que se explicaron anteriormente. Una vez repartido el dinero nos preguntará si estamos seguros de la respuesta, en caso de estarlo deberemos confirmar para saber la respuesta correcta, si no estamos seguros de la respuesta aun estamos a tiempo de cambiarlo. Una vez confirmado, nos saldrá la respuesta correcta y el dinero total que nos queda.
 
+![](https://github.com/aigora/twE105-carlos-juanmi-vicen/blob/master/Images/imagen%203%2C%20contesto%20bien.PNG)
+
+En el caso de no haber repartido dinero en la respuesta correcta el juego ha terminado.
+![](https://github.com/aigora/twE105-carlos-juanmi-vicen/blob/master/Images/IMAGEN%204%20PIERDES.PNG)
+
+Si hemos depositado dinero en la respuesta correcta seguiremos avanzando a lo largo de las ocho preguntas, pero si fallamos una a lo largo de las ocho el juego termina. Si acertamos la última pegunta habremos ganado el dinero que tengamos en nuestro poder en la octava pregunta menos el porcentaje que se lleve hacienda.
+![](foto 5)
 
 
 
